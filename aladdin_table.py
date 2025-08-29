@@ -276,6 +276,7 @@ class AladdinTable(AccelergyPlugIn):
         comparator_interface = {
             "attributes": {"width": math.log2(float(depth))},
             "action_name": action_name,
+            "arguments": interface["arguments"],
         }
         comparator_energy = self.comparator_estimate_energy(comparator_interface)
         energy = reg_energy * datawidth + comparator_energy
